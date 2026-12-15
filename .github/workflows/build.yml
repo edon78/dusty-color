@@ -1,0 +1,31 @@
+name: Build Dusty Color
+
+on:
+  push:
+  workflow_dispatch:
+
+jobs:
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Configure
+        run: cmake -B build -A x64
+      - name: Build
+        run: cmake --build build --config Release --parallel
+      - name: Install Inno Setup
+        run: choco install innosetup -y --no-progress
+      - name: Make installer
+        run: '& "C:\Program Files (x86)\Inno Setup 6\ISCC.exe" installer.iss'
+      - name: Upload installer
+        uses: actions/upload-artifact@v4
+        with:
+          name: DustyColor-Setup
+          path: installer_out/DustyColor-Setup.exe
+      - name: Upload plugin files
+        uses: actions/upload-artifact@v4
+        with:
+          name: DustyColor-Windows-files
+          path: |
+            build/DustyColor_artefacts/Release/VST3
+            build/DustyColor_artefacts/Release/Standalone
