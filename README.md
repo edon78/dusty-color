@@ -11,10 +11,8 @@ It works as a VST3 plugin inside a music program (DAW) and as a separate app.
 
 ## Download
 
-1. Open the **Actions** tab at the top of this page.
-2. Click the newest run with a green check mark.
-3. Under **Artifacts**, click **DustyColor-Setup**. It downloads as a zip file.
-4. Unzip it to get `DustyColor-Setup.exe`.
+1. Open the [latest release](https://github.com/edon78/dusty-color/releases/latest).
+2. Under **Assets**, click `DustyColor-Setup.exe` to download it.
 
 ## Install
 
