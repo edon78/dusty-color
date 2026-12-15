@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dusty Color - User Guide</title>
+<style>
+  body { font-family: "Segoe UI", Arial, sans-serif; color: #222; background: #fff; max-width: 760px; margin: 40px auto; padding: 0 24px 60px; line-height: 1.55; }
+  h1 { font-size: 30px; margin-bottom: 4px; }
+  h2 { font-size: 21px; margin-top: 40px; padding-bottom: 6px; border-bottom: 1px solid #ccc; }
+  h3 { font-size: 16px; margin-top: 26px; }
+  .sub { color: #666; margin-top: 0; }
+  table { border-collapse: collapse; width: 100%; margin: 10px 0 18px; font-size: 14.5px; }
+  th, td { text-align: left; padding: 7px 10px; border-bottom: 1px solid #ddd; vertical-align: top; }
+  th { background: #f2f2f2; font-weight: 600; }
+  td:first-child { white-space: nowrap; font-weight: 600; }
+  .note { background: #f5f5f5; border-left: 4px solid #888; padding: 10px 14px; margin: 14px 0; }
+  code { background: #eee; padding: 1px 5px; border-radius: 3px; font-size: 13.5px; }
+  li { margin-bottom: 5px; }
+</style>
+</head>
+<body>
+
+<h1>Dusty Color</h1>
+<p class="sub">User guide, version 0.1</p>
+
+<p>Dusty Color is a lo-fi effect. It makes clean audio sound like old tape, vinyl, radio or cheap digital gear, and it can add background noise such as crackle, hiss or rain. You can use it as a plugin inside your music program (DAW) or as a separate app.</p>
+
+<h2>1. Install</h2>
+<ol>
+  <li>Double-click <code>DustyColor-Setup.exe</code>.</li>
+  <li>If Windows shows a blue box saying "Windows protected your PC", click <b>More info</b> and then <b>Run anyway</b>. This appears because the installer is not digitally signed.</li>
+  <li>Click <b>Next</b>, <b>Install</b> and <b>Finish</b>.</li>
+</ol>
+<p>The installer puts two things on the PC:</p>
+<ul>
+  <li><b>The plugin</b> (VST3) in <code>C:\Program Files\Common Files\VST3\</code>, the folder music programs scan for plugins.</li>
+  <li><b>The app</b>, which you open from the Start menu as "Dusty Color".</li>
+</ul>
+<p>To remove it, open Windows Settings, go to Apps, find Dusty Color and click Uninstall.</p>
+
+<h2>2. Open it in your music program</h2>
+<ol>
+  <li>Start your DAW (FL Studio, Ableton Live, Cubase, Reaper, Studio One and others).</li>
+  <li>Let it scan for new plugins. Most DAWs do this at start-up. If Dusty Color does not appear, use the "rescan plugins" button in the DAW's plugin settings.</li>
+  <li>Add <b>Dusty Color</b> as an <b>effect</b> on a track. It is an effect, not an instrument, so it goes in an effect slot.</li>
+  <li>Play your track. You should hear the change straight away.</li>
+</ol>
+<div class="note">The plugin is VST3 only. Your DAW must support VST3 plugins (nearly all current ones do). Pro Tools does not.</div>
+
+<h3>Using the app without a DAW</h3>
+<p>Open "Dusty Color" from the Start menu. Click <b>Options</b> at the top left and choose your audio input and output. The app processes whatever comes in through the input, for example a microphone or instrument. Use headphones to avoid feedback.</p>
+
+<h2>3. Quick start</h2>
+<ol>
+  <li>Pick a <b>Preset</b> from the dropdown at the top, for example "Dusty Vinyl" or "Lo-Fi Hip Hop".</li>
+  <li>If the effect is too strong, turn <b>Mix</b> down.</li>
+  <li>If you cannot hear the background noise, turn <b>Noise Level dB</b> up.</li>
+  <li>Change other controls to taste.</li>
+</ol>
+<div class="note">Choosing a preset first resets every control to its starting value, then applies the preset. Any changes you made before are replaced. Your DAW saves the current settings with your project.</div>
+
+<h2>4. The controls</h2>
+
+<h3>Wobble (tape pitch movement)</h3>
+<table>
+  <tr><th>Control</th><th>What it does</th></tr>
+  <tr><td>Wobble Depth</td><td>How much the pitch drifts up and down, like a worn tape. 0 is off.</td></tr>
+  <tr><td>Wobble Rate Hz</td><td>How fast the pitch drifts. Low is slow and dreamy, high is nervous.</td></tr>
+  <tr><td>Flutter</td><td>Adds random, uneven movement on top of the regular wobble.</td></tr>
+</table>
+
+<h3>Colour (tone and grit)</h3>
+<table>
+  <tr><th>Control</th><th>What it does</th></tr>
+  <tr><td>Drive dB</td><td>Warm distortion. Higher is dirtier. Loudness is kept roughly even as you turn it up.</td></tr>
+  <tr><td>Tone Hz</td><td>Cuts the high frequencies. Lower values sound darker and more muffled.</td></tr>
+  <tr><td>Bit Depth</td><td>Lower values give a crunchy, old-sampler sound. 16 is off.</td></tr>
+  <tr><td>Sample Rate Divide</td><td>Higher values give a grainy, "video game" sound. 1 is off.</td></tr>
+  <tr><td>Mix</td><td>Balance between your original sound (0) and the fully affected sound (1). It does not change the noise.</td></tr>
+  <tr><td>Output dB</td><td>Final volume of everything.</td></tr>
+</table>
+
+<h3>Noise bank (100 noises, two layers)</h3>
+<table>
+  <tr><th>Control</th><th>What it does</th></tr>
+  <tr><td>Noise 1 Type</td><td>Choose any of the 100 noises: colours (white, pink, brown), rumbles, hums, tape and radio hiss, static, vinyl crackle, nature, machines, digital and ambience.</td></tr>
+  <tr><td>Noise 1 Level</td><td>Volume of layer 1. 0 is off.</td></tr>
+  <tr><td>Noise 2 Type</td><td>A second noise to stack on top of the first.</td></tr>
+  <tr><td>Noise 2 Level</td><td>Volume of layer 2. It starts at 0, so turn it up to hear it.</td></tr>
+</table>
+
+<h3>Classic noises (eight separate sliders)</h3>
+<p>These work alongside the noise bank. Each slider is the volume of one noise, and all start at 0.</p>
+<table>
+  <tr><th>Control</th><th>What it does</th></tr>
+  <tr><td>Noise: Tape Hiss, Vinyl Crackle, Vinyl Pops, Dust Ticks, Mains Hum, Rumble, Radio Static, Rain</td><td>Volume of each noise.</td></tr>
+  <tr><td>Noise Density</td><td>How often crackles, pops, dust ticks and rain drops happen.</td></tr>
+  <tr><td>Hum Frequency</td><td>50 Hz (Europe) or 60 Hz (USA) for the Mains Hum slider.</td></tr>
+</table>
+
+<h3>Controls for all noise</h3>
+<table>
+  <tr><th>Control</th><th>What it does</th></tr>
+  <tr><td>Noise Level dB</td><td>Master volume of all noise together. Fully down (-60) switches noise off.</td></tr>
+  <tr><td>Noise Lowpass Hz</td><td>Makes all noise darker and softer as you turn it down.</td></tr>
+</table>
+
+<h3>Ducking (noise makes room for the music)</h3>
+<p>With ducking on, the noise gets quieter while your music plays and comes back when the music stops. This keeps crackle and hiss from covering the sound.</p>
+<table>
+  <tr><th>Control</th><th>What it does</th></tr>
+  <tr><td>Duck On</td><td>Switches ducking on or off. It is on by default.</td></tr>
+  <tr><td>Duck Amount</td><td>How much the noise is turned down while music plays. 0 is none, 1 is silent.</td></tr>
+  <tr><td>Duck Threshold dB</td><td>How loud the music must be before ducking starts. Lower values make it react to quieter sounds.</td></tr>
+  <tr><td>Duck Attack ms</td><td>How quickly the noise drops when the music starts.</td></tr>
+  <tr><td>Duck Release ms</td><td>How slowly the noise returns after the music stops.</td></tr>
+</table>
+
+<h2>5. Tips</h2>
+<ul>
+  <li><b>Start gentle.</b> A little wobble and drive usually sounds better than a lot.</li>
+  <li><b>Crackle is quiet by design.</b> Clicks are short, so they sound softer than steady hiss. Raise Noise Level dB or the layer level until it sits right.</li>
+  <li><b>For noise that never stops</b> (sleep or focus sounds), switch Duck On off.</li>
+  <li><b>Stack two layers</b> for richer backgrounds, for example Vinyl Crackle plus Room Tone, or Heavy Rain plus Distant Thunder.</li>
+  <li><b>For a "telephone" or "old radio" voice,</b> lower Tone Hz to around 2500, raise Drive dB and lower Bit Depth.</li>
+</ul>
+
+<h2>6. If something goes wrong</h2>
+<table>
+  <tr><th>Problem</th><th>What to try</th></tr>
+  <tr><td>Plugin not in the DAW</td><td>Rescan plugins. Check that the DAW looks in <code>C:\Program Files\Common Files\VST3\</code> and that you are searching under effects, not instruments.</td></tr>
+  <tr><td>No noise</td><td>Raise Noise Level dB and the Noise 1 Level. If noise only disappears while music plays, that is ducking: lower Duck Amount or switch Duck On off.</td></tr>
+  <tr><td>Sound is too dark</td><td>Raise Tone Hz.</td></tr>
+  <tr><td>Sound is distorted</td><td>Lower Drive dB, raise Bit Depth to 16 and set Sample Rate Divide to 1.</td></tr>
+  <tr><td>Too loud or too quiet</td><td>Use Output dB.</td></tr>
+  <tr><td>App makes a loud squeal</td><td>That is feedback from microphone to speakers. Use headphones or pick a different input in Options.</td></tr>
+</table>
+
+</body>
+</html>
